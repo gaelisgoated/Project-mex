@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Mex - VR Survival</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #050a1a; overflow: hidden; font-family: system-ui, sans-serif; }
+  #ui { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+        background: radial-gradient(circle at 50% 30%, #1d2f66, #050a1a); color: #eaf6ff; text-align: center; z-index: 5; padding: 0 16px; }
+  h1 { font-size: clamp(28px, 6vw, 56px); margin: 0; letter-spacing: 2px; }
+  p { max-width: 560px; margin: 0; opacity: .85; line-height: 1.5; }
+  button { font-size: 20px; padding: 14px 28px; border-radius: 12px; border: 0; cursor: pointer; background: #c41a1a; color: #fff; font-weight: 700; }
+  #desk { background: #2b3f7a; } #vr { display: none; }
+  #msg { color: #ffd98a; min-height: 1.4em; font-size: 14px; }
+  small { opacity: .6; }
+</style>
+</head>
+<body>
+<div id="ui">
+  <h1>PROJECT MEX</h1>
+  <p>Swing your long arms and push off the ground and walls to move. Collect everything, avoid the monster, escape.</p>
+  <button id="vr">Enter VR</button>
+  <button id="desk">Play on desktop</button>
+  <div id="msg"></div>
+  <small>Desktop: click to look, WASD move, Shift run, Space jump, F flashlight, R back to lobby.<br>VR: trigger or A = flashlight, B / Y = back to lobby.</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="textures.js"></script>
+<script src="engine.js"></script>
+<script src="worlds_common.js"></script>
+<script src="lobby.js"></script>
+<script src="forest.js"></script>
+<script src="lab.js"></script>
+<script src="monster.js"></script>
+<script src="net.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
